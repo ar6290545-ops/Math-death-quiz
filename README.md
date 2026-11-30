@@ -1,4 +1,4 @@
-#☠️ Numbers or Nothing
+# Numbers or Nothing
 
 A darkly humorous arithmetic survival game where getting the answer right does not always mean you survive.
 
